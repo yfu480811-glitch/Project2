@@ -1,0 +1,12 @@
+black
+datasets
+fastapi
+httpx
+mypy
+pydantic
+pydantic-settings
+pytest
+ruff
+torch
+transformers
+uvicorn
